@@ -1,0 +1,19 @@
+# Local Sites preview and packaging files
+/.sites-runtime/
+/.sites-checkout/
+/.sites-checkout-*/
+/outputs/
+
+# Local environment settings
+.env
+.env.*
+!.env.example
+
+# Editor, operating system, and log files
+.vscode/
+.idea/
+Thumbs.db
+Desktop.ini
+.DS_Store
+*.log
+.openai
